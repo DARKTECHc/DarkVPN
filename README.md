@@ -1,9 +1,4 @@
-<div align="center">
-
-[![فارسی](https://img.shields.io/badge/%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-FA-22c55e?style=for-the-badge)](README.fa.md)
-[![English](https://img.shields.io/badge/English-EN-2563eb?style=for-the-badge)](README.en.md)
-
-</div>
+<p align="center">🌐&nbsp; <a href="README.fa.md">فارسی</a> &nbsp;·&nbsp; <a href="README.en.md"><b>English</b></a></p>
 
 <div align="center">
 
