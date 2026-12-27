@@ -1,5 +1,12 @@
 <div align="center">
 
+[![فارسی](https://img.shields.io/badge/%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-FA-22c55e?style=for-the-badge)](README.fa.md)
+[![English](https://img.shields.io/badge/English-EN-2563eb?style=for-the-badge)](README.en.md)
+
+</div>
+
+<div align="center">
+
 # DarkVPN
 
 **Fast, secure, multi-protocol VPN client for Android**
@@ -38,6 +45,8 @@
 VLESS · VMess · Trojan · Shadowsocks · Hysteria2 · AnyTLS · TUIC · NaiveProxy · SSH · SOCKS · HTTP Proxy · AmneziaWG · WireGuard · OpenVPN · Cisco/OpenConnect · L2TP/IPsec · IKEv2 · SSTP · DNS
 
 ## Verify download (SHA-256)
+SHA-256 is a public fingerprint of the APK file. It lets anyone check that the downloaded file is exactly the official file and was not changed or replaced. Publishing it is safe: it is not a password or key and cannot be reversed to recover the file or any secret.
+
 | File | SHA-256 |
 |---|---|
 | DarkVPN-v1.3.8-1-arm64-v8a.apk | `197c07d27afbd158b49edc7d5c4a8d9179eb54766a4cd0e3e0c0efbf8dfd8470` |
