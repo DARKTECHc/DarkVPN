@@ -44,11 +44,11 @@ SHA-256 is a public fingerprint of the APK file. It lets anyone check that the d
 
 | File | SHA-256 |
 |---|---|
-| DarkVPN-v1.3.9-1-arm64-v8a.apk | `e73658e6f83816e7d1822bb2de1f9e7acc52ab155e6a9f1ef25f7844b703ae67` |
-| DarkVPN-v1.3.9-2-armeabi-v7a.apk | `0e43ef101b63b325aff416f650bcbf492ed843b01ab6dc0a0d8840b8f5e79818` |
-| DarkVPN-v1.3.9-3-x86.apk | `9d69d4e0b70ad410bf4d5b31ad0fb2ceb60194cedd4d55fe2f2b0f1694c3545c` |
-| DarkVPN-v1.3.9-4-x86_64.apk | `6364f5d21efc5d1d085970d1a4c88943c5bf992ef56c2189c2f0a4e20c6b6de3` |
-| DarkVPN-v1.3.9-5-universal.apk | `72e652c645c9754e6b62a09def390c29ff4c8c603e761cde39b4a73be00e4f5b` |
+| DarkVPN-v1.3.8-1-arm64-v8a.apk | `e73658e6f83816e7d1822bb2de1f9e7acc52ab155e6a9f1ef25f7844b703ae67` |
+| DarkVPN-v1.3.8-2-armeabi-v7a.apk | `0e43ef101b63b325aff416f650bcbf492ed843b01ab6dc0a0d8840b8f5e79818` |
+| DarkVPN-v1.3.8-3-x86.apk | `9d69d4e0b70ad410bf4d5b31ad0fb2ceb60194cedd4d55fe2f2b0f1694c3545c` |
+| DarkVPN-v1.3.8-4-x86_64.apk | `6364f5d21efc5d1d085970d1a4c88943c5bf992ef56c2189c2f0a4e20c6b6de3` |
+| DarkVPN-v1.3.8-5-universal.apk | `72e652c645c9754e6b62a09def390c29ff4c8c603e761cde39b4a73be00e4f5b` |
 
 APK signing certificate SHA-256: `cdb36f91269e12b54e8bf05db6ae4c9b6a585cde4d037b4d2f1b4ecfb3736694`
 
